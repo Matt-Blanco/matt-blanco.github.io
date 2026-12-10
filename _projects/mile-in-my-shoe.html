@@ -1,0 +1,63 @@
+---
+active_section: projects
+---
+
+<div class="row align-items-start">
+    <h2>A Mile in My Shoe</h2>
+    <p>Project Type: Mechanical Automata</p>
+    <div class="col-8 mx-auto">
+        <video loop muted autoplay controls loading="lazy" decoding="async" class="img-fluid float-right"
+            src="https://www.mattblanco.me/mile-in-my-shoe/mile-in-my-shoe-side.mov"
+            alt="A Video of a pink childrens shoe being raised and lowered by a mechanical gear system on a flat rock"></video>
+    </div>
+</div>
+
+<div class="col-10 mx-auto row mt-3">
+    <p>
+        <em>A Mile in My Shoe</em> allows people to experience walking when there is no where to go. Each time the crank
+        is
+        turned, the shoe takes a step. The project was created as a final during the course <em>Fabricating Mechanical
+            Automata (Battaries Not Included)</em> during my time in <a target="_blank" href="https://itp.nyu.edu">ITP
+            at
+            NYU</a>. As a crank is turned, a shaft is rotated causing a cam to turn. As the cam rotates, a connected
+        linkage causes a collar around the central column to move up and down. As the collar moves, the metal bars
+        attached to it causes the shoe to move.
+    </p>
+</div>
+
+<div class="col-10 mx-auto row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 mt-3">
+    {% for image in site.static_files %}
+    {% if image.path contains '/assets/images/mile-in-my-shoe/documentation/' %}
+    <div class="col">
+        <img loading="lazy" decoding="async" class="img-fluid" src="{{ image.path }}"
+            alt="A Mile in My Shoe photo {{ image.basename }}" />
+    </div>
+    {% endif %}
+    {% endfor %}
+</div>
+
+<div class="col-8 mx-auto">
+    <video loop muted autoplay controls loading="lazy" decoding="async" class="img-fluid float-right my-3"
+        src="https://www.mattblanco.me/mile-in-my-shoe/mile-in-my-shoe-top.mov"
+        alt="A Video of a pink childrens shoe being raised and lowered by a mechanical gear system on a flat rock"></video>
+</div>
+
+<div class="col-8 mx-auto">
+    <video loop muted autoplay controls loading="lazy" decoding="async" class="img-fluid float-right my-3"
+        src="https://www.mattblanco.me/mile-in-my-shoe/mile-in-my-shoe-closeup.mov"
+        alt="A Video of a pink childrens shoe being raised and lowered by a mechanical gear system on a flat rock"></video>
+</div>
+
+<div class="row">
+    <h3>Process</h3>
+    <div class="col-10 mx-auto row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 mt-3">
+        {% for image in site.static_files %}
+        {% if image.path contains '/assets/images/mile-in-my-shoe/process/' %}
+        <div class="col">
+            <img loading="lazy" decoding="async" class="img-fluid" src="{{ image.path }}"
+                alt="A Mile in My Shoe photo {{ image.basename }}" />
+        </div>
+        {% endif %}
+        {% endfor %}
+    </div>
+</div>

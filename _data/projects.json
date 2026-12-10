@@ -8,6 +8,14 @@
     "img": "https://www.mattblanco.me/itp/computer-conversation-wide.mp4"
   },
   {
+    "title": "A Mile in My Shoe",
+    "url": "/projects/mile-in-my-shoe",
+    "isArt": true,
+    "isVisible": true,
+    "description": "A mechanical automata that causes a shoe to take a step every time a crank is turned. The work suspends a natural ragged rock ontop of industrial materials.",
+    "img": "https://www.mattblanco.me/mile-in-my-shoe/mile-in-my-shoe-side.mov"
+  },
+  {
     "title": "VizDev",
     "description": "As a contractor for Undaunted Development, I led the front-end engineering and interface design for VizDev. A tool to visualize code, and store information about code in code. If you'd like to learn more about the work, please reach out.",
     "tags": ["data visualization", "software architecture", "engineering"],
