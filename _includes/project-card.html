@@ -14,9 +14,13 @@
     </div>
     <div class="flex-grow-1 d-flex flex-column">
       <p class="mb-0">{{ include.project.description }}</p>
+      {% assign project_path = include.project.url | split: "#" | first | split: "?" | first | remove: ".html" %}
+      {% assign project_page = site.projects | where_exp: "page", "page.url == project_path" | first %}
+      {% if project_page %}
       <p class="mt-auto pt-2 mb-3 mb-md-0 text-underline">
         Details ->
       </p>
+      {% endif %}
     </div>
   </div>
   <div class="asset-container col-12 col-md-6 px-0 ps-md-3">
