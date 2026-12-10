@@ -93,7 +93,7 @@
     "title": "Curatorial Synapses",
     "description": "Exhibited in the 19th International Venice Biennale of Architecture, and as part of 'Constructing La Biennale', Stretching across a 23-meter-long wall, this critical visualization unpacks the curatorial process behind the exhibition Intelligens. Natural. Artificial. Collective. From this nexus, threads representing the selected applications and projects extend, unfolding through the interpretative dimensions of curation. Ethnographic insights, presented as excerpts from interviews, further enrich the narrative by adding depth and context. ",
     "tags": ["Data Visualization", "Code"],
-    "img": "https://pub-b2fdae8a32ba430298f257d3e7c2a231.r2.dev/curatorial-synapes.JPG",
+    "img": "https://www.mattblanco.me/curatorial-synapes.JPG",
     "year": 2025,
     "url": "/projects/curatorial-synapses",
     "isArt": true,
@@ -114,12 +114,12 @@
     "type": "Data Visualization",
     "description": "What begain as a piece of art as a gift to a friend, turned into creating abstract visualizations of weather over the course of a year. Using historic weather data of Sanibel Florida, organic forms are generated based on the temperature, cloud cover, and rainfall of the city. The visual system can also be used to create visualizations for any location on Earth.",
     "tags": ["Design", "Code"],
-    "img": "https://pub-b2fdae8a32ba430298f257d3e7c2a231.r2.dev/sanibel-2013.mov",
+    "img": "https://www.mattblanco.me/sanibel-2013.mov",
     "year": 2024,
     "url": "/projects/passing-time",
     "role": "Designer / Developer",
     "isArt": true,
-    "isVisible": true
+    "isVisible": false
   },
   {
     "title": "Surf's Up",
@@ -135,7 +135,7 @@
     "title": "(Not so) Meta-Data",
     "description": "Photography has become a hobby for everyone. However, no matter the type of camera, or editing tool, used there is hidden information within every photo.",
     "tags": ["Code", "Design"],
-    "img": "https://pub-b2fdae8a32ba430298f257d3e7c2a231.r2.dev/meta-01.png",
+    "img": "https://www.mattblanco.me/meta-01.png",
     "year": 2024,
     "url": "/projects/not-so-meta",
     "isArt": true,
@@ -194,7 +194,7 @@
   {
     "title": "Knowledge Map",
     "description": "Collaborating as part of a small team in the Center for Design, we partnered with Banca Intesa Sanpaolo, Italy's largest bank, to design and develop an interactive visualization platform for managers to understand knowledge distribution throughout the bank, and see through interactive explorations which sections of the company were more knowledgeable about various aspects of company operations.",
-    "tags": ["Code", "Design"],
+    "tags": ["Data Visualization", "Code", "Design"],
     "img": "/assets/images/knowledge_map.png",
     "year": 2022,
     "url": "https://nu-center-for-design.github.io/DataViz_Elearning_phase-3/#/",
