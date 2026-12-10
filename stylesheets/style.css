@@ -134,7 +134,7 @@ a.card-title:hover, a.project-info:hover {
 
 p a,
 #title > a,
-.project-row .card-title-text,
+.project-row,
 .research-title > a,
 .writing-list h5 > a {
   background-image: linear-gradient(var(--link-highlight), var(--link-highlight));
@@ -323,6 +323,11 @@ a.project-row,
 a.project-row:hover,
 a.project-row:focus {
   text-decoration: none;
+}
+
+.project-row,
+.project-row * {
+  cursor: pointer;
 }
 
 .project-row .card-title {
