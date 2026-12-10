@@ -92,6 +92,10 @@ a:hover, button:hover {
   /* url('/assets/images/blanco-logo-icon-small.png'), auto !important; */
 }
 
+a.card-title:hover, a.project-info:hover {
+  text-decoration: none;
+}
+
 .link:after{
   content: '';
   position: relative;
@@ -260,6 +264,12 @@ img {
 
 .project-row .card-title {
   padding-top: 0;
+  width: fit-content;
+}
+
+/* Reuse the .link underline animation (see #title) when hovering anywhere in the row */
+.project-row:hover .link:after {
+  width: 100%;
 }
 
 @media (min-width: 768px) {
