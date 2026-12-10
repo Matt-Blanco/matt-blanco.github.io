@@ -12,14 +12,10 @@ title: Research
         <div class="col-sm-6">
           <div class="research">
             <div class="research-info">
-              <a href="{{ research.paperLink }}" target="_blank">
-                <h4 class="research-title">
-                  {{ research.title }}
-                </h4>
-              </a>
-              <a href="{{ research.affLink }}">
-                <p>{{ research.affiliation }}</p>
-              </a>
+              <h4 class="research-title">
+                <a href="{{ research.paperLink }}" target="_blank">{{ research.title }}</a>
+              </h4>
+              <p><a href="{{ research.affLink }}">{{ research.affiliation }}</a></p>
               <p>{{ research.abstract }}</p>
             </div>
           </div>
@@ -28,14 +24,10 @@ title: Research
         <div class="col-sm-6">
           <div class="research">
             <div class="research-info">
-              <a href="{{ research.paperLink }}">
-                <h4 class="research-title">
-                  {{ research.title }}
-                </h4>
-              </a>
-              <a href="{{ research.affLink }}">
-                <p>{{ research.affiliation }}</p>
-              </a>
+              <h4 class="research-title">
+                <a href="{{ research.paperLink }}">{{ research.title }}</a>
+              </h4>
+              <p><a href="{{ research.affLink }}">{{ research.affiliation }}</a></p>
               <p>{{ research.abstract }}</p>
             </div>
           </div>

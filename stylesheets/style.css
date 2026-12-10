@@ -11,7 +11,7 @@
   /* cursor: url('/assets/images/blanco-logo-outline-small.png'), auto; */
 }
 
-p, small {
+p {
   font-family: "Inter", "Lato", sans-serif !important;
   font-weight: 300;
 }
@@ -126,6 +126,51 @@ a.card-title:hover, a.project-info:hover {
   background: #000000;
   cursor: pointer;
   /* url('/assets/images/blanco-logo-icon-small.png'), auto !important; */}
+
+/* Highlighter-style background sweep for links in paragraphs and the page title */
+:root {
+  --link-highlight: rgba(255, 220, 63, 0.75);
+}
+
+p a,
+#title > a,
+.project-row .card-title-text,
+.research-title > a,
+.writing-list h5 > a {
+  background-image: linear-gradient(var(--link-highlight), var(--link-highlight));
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 100%;
+  transition: background-size 0.25s ease;
+  /* Keep the highlight continuous when a link wraps across lines */
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.card-title,
+p a,
+p a:focus-visible,
+#title > a,
+#title > a:focus-visible,
+.project-row .card-title-text,
+.project-row:focus-visible .card-title-text,
+.research-title > a,
+.research-title > a:focus-visible,
+.writing-list h5 > a,
+.writing-list h5 > a:focus-visible {
+  background-size: 100% 100%;
+  text-decoration: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  p a,
+  #title > a,
+  .project-row .card-title-text,
+  .research-title > a,
+  .writing-list h5 > a {
+    transition: none;
+  }
+}
 
 #about-image {
   max-width: 25vw;
