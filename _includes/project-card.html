@@ -1,8 +1,18 @@
-<div class="card bg-transparent bg-none">
-  <a target="_blank" class="project-info" href="{{ include.project.url }}">
-    <h4 class="card-title">{{ include.project.title }}</h4>
-  </a>
-  <a target="_blank" class="asset-container" href="{{ include.project.url }}">
+<div class="project-row row mx-0 py-3">
+  <div class="col-12 col-md-6 px-0 pe-md-3 align-self-start">
+    <a target="_blank" class="project-info" href="{{ include.project.url }}">
+      <h4 class="card-title">{{ include.project.title }}</h4>
+    </a>
+    <div class="project-info mt-2">
+      <div class="d-none">
+        {% for tag in include.project.tags %}
+          <span class="">{{ tag }}</span>
+        {% endfor %}
+      </div>
+      <p class="mb-md-0">{{ include.project.description }}</p>
+    </div>
+  </div>
+  <a target="_blank" class="asset-container col-12 col-md-6 px-0 ps-md-3" href="{{ include.project.url }}">
     <div class="card-img">
       {% if include.project.isArt %}{% assign img_class = "art-img" %}{% else %}{% assign img_class = "work-img" %}{%
       endif %}
@@ -15,12 +25,4 @@
       {% endif %}
     </div>
   </a>
-  <div class="project-info mt-2">
-    <div class="d-none">
-        {% for tag in include.project.tags %}
-          <span class="">{{ tag }}</span>
-        {% endfor %}
-      </div>
-    <p class="">{{ include.project.description }}</p>
-  </div>
 </div>

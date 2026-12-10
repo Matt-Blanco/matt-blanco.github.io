@@ -1,11 +1,11 @@
 $(document).ready(function() {
-  $('.card').on({
+  $('.project-row').on({
     mouseenter: function(){
       $(this).removeClass('faded');
-      $('.card').not(this).addClass('faded');
+      $('.project-row').not(this).addClass('faded');
     },
     mouseleave: function(){
-      $('.card').removeClass('faded');
+      $('.project-row').removeClass('faded');
     }
   });
 
