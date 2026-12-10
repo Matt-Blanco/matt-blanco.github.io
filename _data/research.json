@@ -1,5 +1,12 @@
 [
   {
+    "title": "Providing Form to Function: Exploring Code through Visualization",
+    "abstract": "As digital spaces increasingly shape our daily lives, there's a growing need to better comprehend how the software we use functions. Relying on digital technology without understanding its workings diminishes user agency, and a lack of understanding reduces its accountability. However, by learning about how software operates and its constructed, we can reclaim agency in the digital technologies we use. Throughout this paper, we explore the relationship between digital literacy, computational thinking, and agency, and argue that information visualization can serve as a transparent method to make abstract code more accessible. Exploring Hidden Worlds is an exploratory tool that merges information visualization and programming language analysis to visualize code in three-dimensional space. This interactive approach empowers users by enabling them to explore code at their own pace and uncover the underlying structure of software development. The project draws from computer science, information design, communication design, and user experience design to envision a novel way to interact with the intangible nature of code.",
+    "affiliation": "New York University",
+    "affLink": "",
+    "paperLink": "https://2025.xcoax.org/xcoax2025.pdf"
+  },
+  {
     "title": "Exploring Hidden Worlds: Investigating a New Future of Code",
     "abstract": "Over the last decade, as our digital needs have expanded, so too has the scope and complexity of the infrastructure, tools, and services built using code. Code has become increasingly complex for an individual to understand, projects now span tens of thousands of lines of code across dozens of directories.This increasing complexity and interdependency calls for new ways to make sense of it. Experts have used information visualization to aid in code comprehension and understanding, but few, if any, visualization tools exist to help understand the structure and scale of code code especially for non-experts. Exploring Hidden Worlds attempts to create an explorable 3D visualization to give form and materiality to the intangible and difficult to understand infrastructure behind software.",
     "affiliation": "Northeastern University RISE 2024",
