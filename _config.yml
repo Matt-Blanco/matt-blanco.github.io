@@ -16,6 +16,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - content
+  - scripts
 
 defaults:
   -

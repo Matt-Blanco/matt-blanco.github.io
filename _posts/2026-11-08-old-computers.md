@@ -15,14 +15,14 @@ Before beginning any interesting experiments, I wanted to get the computer conne
 
 <div class="row justify-content-center">
   <div class="col-10 col-md-6">
-    <img loading="lazy" decoding="async" class="img-fluid mb-3" src="/assets/images/posts/old-computers/EFCDF911-10AF-414D-B3A7-06265B5AECB3_1_105_c.jpeg" alt="" />
+    <img loading="lazy" decoding="async" class="img-fluid mb-3" src="/assets/images/posts/old-computers/EFCDF911-10AF-414D-B3A7-06265B5AECB3_1_105_c.webp" alt="" />
     <small class="d-block text-center mb-3">The Apple IIgs disassembled</small>
   </div>
 </div>
 
 <div class="row justify-content-center">
   <div class="col-10 col-md-6">
-    <img loading="lazy" decoding="async" class="img-fluid mb-3" src="/assets/images/posts/old-computers/B4CF0661-345A-4FFC-9E25-D11C1287748C_1_105_c.jpeg" alt="" />
+    <img loading="lazy" decoding="async" class="img-fluid mb-3" src="/assets/images/posts/old-computers/B4CF0661-345A-4FFC-9E25-D11C1287748C_1_105_c.webp" alt="" />
     <small class="d-block text-center mb-3">Close-up view of the Apple II's motherboard</small>
   </div>
 </div>
@@ -31,7 +31,7 @@ So I ordered the DB-25 variant of the card since it was the most recommended for
 
 <div class="row justify-content-center">
   <div class="col-10 col-md-6">
-    <img loading="lazy" decoding="async" class="img-fluid mb-3" src="/assets/images/posts/old-computers/bluescsi.png" alt="" />
+    <img loading="lazy" decoding="async" class="img-fluid mb-3" src="/assets/images/posts/old-computers/bluescsi.webp" alt="" />
     <small class="d-block text-center mb-3">An assembled DB-25 BlueSCSI device</small>
   </div>
 </div>
@@ -46,14 +46,14 @@ Carefully opening the Apple II, it was straightforward to insert the expansion c
 
 <div class="row justify-content-center">
   <div class="col-10 col-md-6">
-    <img loading="lazy" decoding="async" class="img-fluid mb-3" src="/assets/images/posts/old-computers/Pasted%20image%2020261108135726.png" alt="" />
+    <img loading="lazy" decoding="async" class="img-fluid mb-3" src="/assets/images/posts/old-computers/Pasted%20image%2020261108135726.webp" alt="" />
     <small class="d-block text-center mb-3">Messaging the Cirtech SCSI card on Ebay</small>
   </div>
 </div>
 
 <div class="row justify-content-center">
   <div class="col-10 col-md-6">
-    <img loading="lazy" decoding="async" class="img-fluid mb-3" src="/assets/images/posts/old-computers/control-panel.png" alt="" />
+    <img loading="lazy" decoding="async" class="img-fluid mb-3" src="/assets/images/posts/old-computers/control-panel.webp" alt="" />
     <small class="d-block text-center mb-3">Navigating to the Apple II built-in control panel</small>
   </div>
 </div>
@@ -74,7 +74,7 @@ CiderPress acted as a mediator between my Mac and Apple II where I could find [e
 
 <div class="row justify-content-center">
   <div class="col-10 col-md-6">
-    <img loading="lazy" decoding="async" class="img-fluid mb-3" src="/assets/images/posts/old-computers/344F14B6-7301-4B26-B15B-FCF0C13613E9_1_105_c.jpeg" alt="" />
+    <img loading="lazy" decoding="async" class="img-fluid mb-3" src="/assets/images/posts/old-computers/344F14B6-7301-4B26-B15B-FCF0C13613E9_1_105_c.webp" alt="" />
     <small class="d-block text-center mb-3">The Apple II loading GS/OS System 6.0.1</small>
   </div>
 </div>
@@ -85,7 +85,7 @@ Continuously loading various software became more of a ritual than specific proc
 
 <div class="row justify-content-center">
   <div class="col-10 col-md-6">
-    <img loading="lazy" decoding="async" class="img-fluid mb-1" src="/assets/images/posts/old-computers/Pasted%20image%2020261108122048.png" alt="" />
+    <img loading="lazy" decoding="async" class="img-fluid mb-1" src="/assets/images/posts/old-computers/Pasted%20image%2020261108122048.webp" alt="" />
     <small class="d-block text-center mb-3">Note: BlueSCSI disk images are loaded in reverse from six to one</small>
   </div>
 </div>
@@ -94,14 +94,14 @@ When booting up the computer occasionally it would fail, and to be safe, any cha
 
 <div class="row justify-content-center">
   <div class="col-10 col-md-6">
-    <img loading="lazy" decoding="async" class="img-fluid mb-1" src="/assets/images/posts/old-computers/Screenshot%202026-11-04%20at%201.20.06%20PM.png" alt="" />
+    <img loading="lazy" decoding="async" class="img-fluid mb-1" src="/assets/images/posts/old-computers/Screenshot%202026-11-04%20at%201.20.06%20PM.webp" alt="" />
     <small class="d-block text-center mb-3">Screenshot of Marrinetti's website</small>
   </div>
 </div>
 
 <div class="row justify-content-center">
   <div class="col-10 col-md-6">
-    <img loading="lazy" decoding="async" class="img-fluid mb-1" src="/assets/images/posts/old-computers/Pasted%20image%2020261108123730.png" alt="" />
+    <img loading="lazy" decoding="async" class="img-fluid mb-1" src="/assets/images/posts/old-computers/Pasted%20image%2020261108123730.webp" alt="" />
     <small class="d-block text-center mb-3">Screenshot of Marrinetti networking software</small>
   </div>
 </div>
@@ -137,7 +137,7 @@ The process of software iterations looked like the following:
 
 <div class="row justify-content-center">
   <div class="col-10 col-md-6">
-    <img loading="lazy" decoding="async" class="img-fluid mb-1" src="/assets/images/posts/old-computers/IMG_7769%202.jpg" alt="" />
+    <img loading="lazy" decoding="async" class="img-fluid mb-1" src="/assets/images/posts/old-computers/IMG_7769%202.webp" alt="" />
     <small class="d-block text-center mb-3">Common example of a failed program run with its HEX dump</small>
   </div>
 </div>
@@ -150,7 +150,7 @@ To test that the Link Layer was in fact working, I loaded a website. I'm not the
 
 <div class="row justify-content-center">
   <div class="col-10 col-md-6">
-    <img loading="lazy" decoding="async" class="img-fluid mb-3" src="/assets/images/posts/old-computers/IMG_7817%202.jpg" alt="" />
+    <img loading="lazy" decoding="async" class="img-fluid mb-3" src="/assets/images/posts/old-computers/IMG_7817%202.webp" alt="" />
     <small class="d-block text-center mb-3">Loading the Webber homepage through the Webber browser</small>
   </div>
 </div>

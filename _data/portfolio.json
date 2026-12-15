@@ -7,7 +7,7 @@
             "computer science, ",
             "design"
         ],
-        "img": "/assets/images/hidden-worlds/full-vis.png",
+        "img": "/assets/images/hidden-worlds/full-vis.webp",
         "year": 2024,
         "url": "/projects/exploring-hidden-worlds",
         "role": "Researcher - Undergraduate thesis"
@@ -46,7 +46,7 @@
             "computer science, ",
             "design"
         ],
-        "img": "/assets/images/olli.png",
+        "img": "/assets/images/olli.webp",
         "year": 2022,
         "url": "https://mitvis.github.io/olli/",
         "role": "Researcher"
@@ -58,7 +58,7 @@
         "tags": [
             "service design"
         ],
-        "img": "/assets/images/eyewatch/eyewatch_service_blueprint.png",
+        "img": "/assets/images/eyewatch/eyewatch_service_blueprint.webp",
         "year": 2024,
         "url": "/projects/eyewatch",
         "role": "Designer"
@@ -71,7 +71,7 @@
             "computer science, ",
             "design"
         ],
-        "img": "/assets/images/banca_intesa.png",
+        "img": "/assets/images/banca_intesa.webp",
         "year": 2024,
         "url": "/projects/intesa_processes",
         "role": "UI & Visualization Developer"

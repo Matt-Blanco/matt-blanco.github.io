@@ -11,7 +11,7 @@
     "abstract": "Over the last decade, as our digital needs have expanded, so too has the scope and complexity of the infrastructure, tools, and services built using code. Code has become increasingly complex for an individual to understand, projects now span tens of thousands of lines of code across dozens of directories.This increasing complexity and interdependency calls for new ways to make sense of it. Experts have used information visualization to aid in code comprehension and understanding, but few, if any, visualization tools exist to help understand the structure and scale of code code especially for non-experts. Exploring Hidden Worlds attempts to create an explorable 3D visualization to give form and materiality to the intangible and difficult to understand infrastructure behind software.",
     "affiliation": "Northeastern University RISE 2024",
     "affLink": "",
-    "paperLink": "/assets/images/RISE-poster.png"
+    "paperLink": "/assets/images/RISE-poster.webp"
   },
   {
     "title": "Harnessing Information Visualization as a Vehicle for Translational Design",
